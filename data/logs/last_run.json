@@ -1,8 +1,28 @@
 {
- "cmd": "grade",
+ "cmd": "card",
  "ok": true,
- "at": "2026-12-09T04:59:45.413846+00:00",
+ "at": "2026-12-09T23:34:12.226655+00:00",
  "log": [
-  "auto -> grade (23:59 ET)"
+  "auto -> card (18:34 ET)",
+  "odds basketball_nba: 0 pregame games, credits remaining 464",
+  "no NBA games today",
+  "odds icehockey_nhl: 3 pregame games, credits remaining 461",
+  "price scan NHL: 0 flags",
+  "NHL teams 2027: 32 (xG adj on 32)",
+  "NHL model: 6 priced, 0 A/B",
+  "odds americanfootball_nfl: 15 pregame games, credits remaining 458",
+  "price scan NFL: 0 flags",
+  "FPI nfl: 32 teams ('San Francisco 49ers', {'fpi': 8.003, 'g': 12.0})",
+  "NFL model: 15 priced, 1 A/B",
+  "odds americanfootball_ncaaf: 1 pregame games, credits remaining 455",
+  "price scan NCAAF: 0 flags",
+  "FPI college-football: 138 teams ('Georgia Bulldogs', {'fpi': 30.756, 'g': 13.0})",
+  "NCAAF model: 1 priced, 1 A/B",
+  "odds basketball_ncaab: 30 pregame games, credits remaining 452",
+  "price scan NCAAM: 0 flags",
+  "CBB teams 2027: 365",
+  "NCAAM model: 42 priced, 18 A/B",
+  "NCAAM unmatched teams (6): ['Cal Baptist Lancers', 'Fort Wayne Mastodons', 'GW Revolutionaries', 'Prairie View Panthers', 'SE Missouri St Redhawks', 'Tenn-Martin Skyhawks']",
+  "multi: 9 model plays, 0 price plays, credits 452"
  ]
 }
