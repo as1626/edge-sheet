@@ -1,11 +1,8 @@
 {
  "cmd": "grade",
  "ok": true,
- "at": "2026-12-10T04:57:28.593475+00:00",
+ "at": "2026-12-10T08:19:23.789642+00:00",
  "log": [
-  "auto -> grade (23:57 ET)",
-  "graded New Haven Chargers +1.5: lost -0.00u",
-  "graded Central Michigan Chippewas +4.5: lost -0.00u",
-  "graded Over 154.5: won +0.00u"
+  "auto -> grade (03:19 ET)"
  ]
 }
