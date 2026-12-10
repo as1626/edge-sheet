@@ -7725,9 +7725,9 @@
    "market_signal": "neutral",
    "close_line": null,
    "close_src": null,
-   "status": "pending",
-   "score": null,
-   "result_units": null,
+   "status": "lost",
+   "score": "NJIT Highlanders 63, New Haven Chargers 60",
+   "result_units": -0.0,
    "note": "Tracked until this model is validated"
   },
   {
@@ -7824,9 +7824,9 @@
    "market_signal": "neutral",
    "close_line": null,
    "close_src": null,
-   "status": "pending",
-   "score": null,
-   "result_units": null,
+   "status": "lost",
+   "score": "Kent State Golden Flashes 86, Central Michigan Chippewas 71",
+   "result_units": -0.0,
    "note": "Tracked until this model is validated"
   },
   {
@@ -7857,9 +7857,9 @@
    "market_signal": "neutral",
    "close_line": null,
    "close_src": null,
-   "status": "pending",
-   "score": null,
-   "result_units": null,
+   "status": "won",
+   "score": "Jacksonville Dolphins 82, South Florida Bulls 85",
+   "result_units": 0.0,
    "note": "Tracked until this model is validated"
   }
  ],
@@ -7877,7 +7877,7 @@
    "note": "Voided 15 plays added by the 8:49 PM card run after their games had started (live odds priced as pregame). Bug fixed: started games are now excluded everywhere."
   }
  ],
- "updated_label": "Wed Dec 9 \u00b7 6:34 PM ET",
+ "updated_label": "Wed Dec 9 \u00b7 11:57 PM ET",
  "slate_date": "2026-12-09",
  "slate_label": "Wed Dec 9",
  "run_note": "Props skipped: 33 Odds API credits left (floor 120).",
