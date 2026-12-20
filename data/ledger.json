@@ -7861,6 +7861,135 @@
    "score": "Jacksonville Dolphins 82, South Florida Bulls 85",
    "result_units": 0.0,
    "note": "Tracked until this model is validated"
+  },
+  {
+   "id": "2026-12-20|Detroit Lions @ Minnesota Vikings|Spread",
+   "date": "2026-12-20",
+   "start": "2026-12-21T01:20:00Z",
+   "sport": "NFL",
+   "engine": "Team model",
+   "game": "Detroit Lions @ Minnesota Vikings",
+   "away": "Detroit Lions",
+   "home": "Minnesota Vikings",
+   "market": "Spread",
+   "pick": "Detroit Lions +4.5",
+   "pick_team": "Detroit Lions",
+   "side": "away",
+   "line": 4.5,
+   "price": -120,
+   "grade": "C",
+   "stake": 0.0,
+   "model_line": 0.4,
+   "fair_line": 2.8,
+   "pinnacle_open": 3.7,
+   "ev_pct": 0.7,
+   "gap": 4.1,
+   "why": "Ratings +1.1 \u00b7 Home -1.5",
+   "projection": "FPI Minnesota Vikings +2.1, Detroit Lions +3.3",
+   "signals": [],
+   "market_signal": "neutral",
+   "close_line": null,
+   "close_src": null,
+   "status": "pending",
+   "score": null,
+   "result_units": null,
+   "note": "Tracked until this model is validated"
+  },
+  {
+   "id": "2026-12-20|Miami Dolphins @ Green Bay Packers|Moneyline|away|scan",
+   "date": "2026-12-20",
+   "start": "2026-12-20T18:00:00Z",
+   "sport": "NFL",
+   "engine": "Price edge",
+   "game": "Miami Dolphins @ Green Bay Packers",
+   "away": "Miami Dolphins",
+   "home": "Green Bay Packers",
+   "market": "Moneyline",
+   "pick": "Miami Dolphins ML",
+   "pick_team": "Miami Dolphins",
+   "side": "away",
+   "line": null,
+   "price": 810,
+   "grade": "Price",
+   "stake": 0.07,
+   "model_line": null,
+   "fair_line": 774,
+   "pinnacle_open": null,
+   "ev_pct": 4.1,
+   "gap": null,
+   "why": "Pinnacle no-vig fair +774 (11.4%) vs FanDuel +810",
+   "signals": [],
+   "market_signal": "neutral",
+   "close_line": null,
+   "close_src": null,
+   "status": "pending",
+   "score": null,
+   "result_units": null
+  },
+  {
+   "id": "2026-12-20|New York Jets @ Arizona Cardinals|Moneyline|home|scan",
+   "date": "2026-12-20",
+   "start": "2026-12-20T21:05:00Z",
+   "sport": "NFL",
+   "engine": "Price edge",
+   "game": "New York Jets @ Arizona Cardinals",
+   "away": "New York Jets",
+   "home": "Arizona Cardinals",
+   "market": "Moneyline",
+   "pick": "Arizona Cardinals ML",
+   "pick_team": "Arizona Cardinals",
+   "side": "home",
+   "line": null,
+   "price": 205,
+   "grade": "Price",
+   "stake": 0.18,
+   "model_line": null,
+   "fair_line": 196,
+   "pinnacle_open": null,
+   "ev_pct": 2.9,
+   "gap": null,
+   "why": "Pinnacle no-vig fair +196 (33.7%) vs FanDuel +205",
+   "signals": [],
+   "market_signal": "neutral",
+   "close_line": null,
+   "close_src": null,
+   "status": "pending",
+   "score": null,
+   "result_units": null
+  },
+  {
+   "id": "2026-12-20|Ashton Dulin|receptions|scan",
+   "date": "2026-12-20",
+   "start": "2026-12-20T18:00:00Z",
+   "sport": "NFL",
+   "engine": "Price edge",
+   "game": "Indianapolis Colts @ Tennessee Titans",
+   "away": "Indianapolis Colts",
+   "home": "Tennessee Titans",
+   "market": "Prop",
+   "player": "Ashton Dulin",
+   "stat": "receptions",
+   "side": "Over",
+   "pick": "Ashton Dulin Over 1.5 Rec",
+   "pick_team": null,
+   "event_id": "3b696c07ff6a1ef461d023a73db17584",
+   "line": 1.5,
+   "price": 182,
+   "grade": "Price",
+   "stake": 0.25,
+   "model_line": null,
+   "fair_line": null,
+   "pinnacle_open": null,
+   "ev_pct": 4.4,
+   "gap": null,
+   "why": "Pinnacle no-vig fair +170 (37.0%) vs FanDuel +182",
+   "signals": [],
+   "market_signal": "neutral",
+   "close_line": null,
+   "close_src": null,
+   "status": "pending",
+   "score": null,
+   "result_units": null
   }
  ],
  "snapshots": [
@@ -7877,11 +8006,11 @@
    "note": "Voided 15 plays added by the 8:49 PM card run after their games had started (live odds priced as pregame). Bug fixed: started games are now excluded everywhere."
   }
  ],
- "updated_label": "Fri Dec 18 \u00b7 10:09 AM ET",
- "slate_date": "2026-12-09",
- "slate_label": "Wed Dec 9",
+ "updated_label": "Sun Dec 20 \u00b7 9:41 AM ET",
+ "slate_date": "2026-12-20",
+ "slate_label": "Sun Dec 20",
  "run_note": "Props skipped: 33 Odds API credits left (floor 120).",
- "credits": "18",
+ "credits": "344",
  "holds": [],
  "voided": [
   {
@@ -7976,929 +8105,282 @@
   }
  ],
  "games": {
-  "date": "2026-11-09",
+  "date": "2026-12-20",
   "rows": [
    {
-    "sport": "NBA",
-    "game": "Washington Wizards @ Detroit Pistons",
-    "away": "Washington Wizards",
-    "home": "Detroit Pistons",
-    "start": "2026-11-10T00:10:00Z",
-    "markets": {
-     "Spread": {
-      "fd": -10.5,
-      "ours": -19.3,
-      "gap": 8.8,
-      "grade": "B",
-      "ev": 13.7,
-      "side": "Detroit Pistons -10.5"
-     },
-     "Total": {
-      "fd": 218.5,
-      "ours": 221.6,
-      "gap": 3.1,
-      "grade": "C",
-      "ev": 0.1,
-      "side": "Over 218.5"
-     }
-    }
-   },
-   {
-    "sport": "NBA",
-    "game": "Cleveland Cavaliers @ Charlotte Hornets",
-    "away": "Cleveland Cavaliers",
-    "home": "Charlotte Hornets",
-    "start": "2026-11-10T00:10:00Z",
-    "markets": {
-     "Spread": {
-      "fd": 8.5,
-      "ours": 1.9,
-      "gap": 6.6,
-      "grade": "C",
-      "ev": 12.5,
-      "side": "Charlotte Hornets +8.5"
-     },
-     "Total": {
-      "fd": 214.5,
-      "ours": 219.9,
-      "gap": 5.4,
-      "grade": "C",
-      "ev": 4.3,
-      "side": "Over 214.5"
-     }
-    }
-   },
-   {
-    "sport": "NBA",
-    "game": "Los Angeles Lakers @ Atlanta Hawks",
-    "away": "Los Angeles Lakers",
-    "home": "Atlanta Hawks",
-    "start": "2026-11-10T00:10:00Z",
-    "markets": {
-     "Total": {
-      "fd": 235.5,
-      "ours": 234.2,
-      "gap": 0,
-      "grade": "",
-      "ev": 1.3,
-      "side": "Over 235.5"
-     },
-     "Spread": {
-      "fd": -2.5,
-      "ours": -3.5,
-      "gap": 1.0,
-      "grade": "",
-      "ev": -3.7,
-      "side": "Atlanta Hawks -2.5"
-     }
-    }
-   },
-   {
-    "sport": "NBA",
-    "game": "Memphis Grizzlies @ Toronto Raptors",
-    "away": "Memphis Grizzlies",
-    "home": "Toronto Raptors",
-    "start": "2026-11-10T00:40:00Z",
-    "markets": {
-     "Spread": {
-      "fd": -2.5,
-      "ours": -7.8,
-      "gap": 5.3,
-      "grade": "B",
-      "ev": 7.4,
-      "side": "Toronto Raptors -2.5"
-     },
-     "Total": {
-      "fd": 228.5,
-      "ours": 227.3,
-      "gap": 0,
-      "grade": "",
-      "ev": 3.7,
-      "side": "Over 228.5"
-     }
-    }
-   },
-   {
-    "sport": "NBA",
-    "game": "Indiana Pacers @ Dallas Mavericks",
-    "away": "Indiana Pacers",
-    "home": "Dallas Mavericks",
-    "start": "2026-11-10T01:10:00Z",
-    "markets": {
-     "Spread": {
-      "fd": -3.5,
-      "ours": -5.3,
-      "gap": 1.8,
-      "grade": "",
-      "ev": -0.1,
-      "side": "Dallas Mavericks -3.5"
-     },
-     "Total": {
-      "fd": 225.5,
-      "ours": 225.7,
-      "gap": 0.2,
-      "grade": "",
-      "ev": -3.4,
-      "side": "Over 225.5"
-     }
-    }
-   },
-   {
-    "sport": "NBA",
-    "game": "Denver Nuggets @ Houston Rockets",
-    "away": "Denver Nuggets",
-    "home": "Houston Rockets",
-    "start": "2026-11-10T01:40:00Z",
-    "markets": {
-     "Spread": {
-      "fd": 8.5,
-      "ours": 6.2,
-      "gap": 2.3,
-      "grade": "C",
-      "ev": 1.6,
-      "side": "Denver Nuggets +8.5"
-     },
-     "Total": {
-      "fd": 220.5,
-      "ours": 223.4,
-      "gap": 2.9,
-      "grade": "C",
-      "ev": 0.7,
-      "side": "Over 220.5"
-     }
-    }
-   },
-   {
-    "sport": "NBA",
-    "game": "San Antonio Spurs @ Phoenix Suns",
-    "away": "San Antonio Spurs",
-    "home": "Phoenix Suns",
-    "start": "2026-11-10T02:10:00Z",
-    "markets": {
-     "Spread": {
-      "fd": 8.5,
-      "ours": 5.7,
-      "gap": 2.8,
-      "grade": "C",
-      "ev": 0.2,
-      "side": "Phoenix Suns +8.5"
-     },
-     "Total": {
-      "fd": 226.5,
-      "ours": 220.7,
-      "gap": 0,
-      "grade": "",
-      "ev": -4.6,
-      "side": "Over 226.5"
-     }
-    }
-   },
-   {
-    "sport": "NBA",
-    "game": "New Orleans Pelicans @ Golden State Warriors",
-    "away": "New Orleans Pelicans",
-    "home": "Golden State Warriors",
-    "start": "2026-11-10T03:10:00Z",
-    "markets": {
-     "Total": {
-      "fd": 232.5,
-      "ours": 229.6,
-      "gap": 0,
-      "grade": "",
-      "ev": 1.6,
-      "side": "Over 232.5"
-     },
-     "Spread": {
-      "fd": 9.5,
-      "ours": 9.1,
-      "gap": 0.4,
-      "grade": "",
-      "ev": -3.5,
-      "side": "New Orleans Pelicans +9.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAF",
-    "game": "Western Michigan Broncos @ Akron Zips",
-    "away": "Western Michigan Broncos",
-    "home": "Akron Zips",
-    "start": "2026-11-11T00:00:00Z",
-    "markets": {
-     "Spread": {
-      "fd": -14.5,
-      "ours": -16.7,
-      "gap": 2.2,
-      "grade": "C",
-      "ev": 1.9,
-      "side": "Western Michigan Broncos -14.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAF",
-    "game": "Kent State Golden Flashes @ Bowling Green Falcons",
-    "away": "Kent State Golden Flashes",
-    "home": "Bowling Green Falcons",
-    "start": "2026-11-11T00:00:00Z",
+    "sport": "NFL",
+    "game": "Atlanta Falcons @ Washington Commanders",
+    "away": "Atlanta Falcons",
+    "home": "Washington Commanders",
+    "start": "2026-12-20T18:00:00Z",
     "markets": {
      "Spread": {
       "fd": -5.5,
-      "ours": -8.7,
-      "gap": 3.2,
-      "grade": "C",
-      "ev": 0.8,
-      "side": "Bowling Green Falcons -5.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "Marshall Thundering Herd @ Ohio State Buckeyes",
-    "away": "Marshall Thundering Herd",
-    "home": "Ohio State Buckeyes",
-    "start": "2026-11-09T23:00:00Z",
-    "markets": {
-     "Total": {
-      "fd": 161.5,
-      "ours": 158.3,
-      "gap": 3.2,
+      "ours": -7.6,
+      "gap": 2.1,
       "grade": "",
-      "ev": -0.2,
-      "side": "Under 161.5"
+      "ev": -1.2,
+      "side": "Washington Commanders -5.5"
      }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "Howard Bison @ Pennsylvania Quakers",
-    "away": "Howard Bison",
-    "home": "Pennsylvania Quakers",
-    "start": "2026-11-09T23:30:00Z",
-    "markets": {
-     "Spread": {
-      "fd": -5.5,
-      "ours": -7.4,
-      "gap": 1.9,
-      "grade": "",
-      "ev": -4.7,
-      "side": "Pennsylvania Quakers -5.5"
-     },
-     "Total": {
-      "fd": 156.5,
-      "ours": 150.9,
-      "gap": 5.6,
-      "grade": "B",
-      "ev": 2.0,
-      "side": "Under 156.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "Syracuse Orange @ Indiana Hoosiers",
-    "away": "Syracuse Orange",
-    "home": "Indiana Hoosiers",
-    "start": "2026-11-09T23:30:00Z",
-    "markets": {
-     "Spread": {
-      "fd": 5.5,
-      "ours": 2.1,
-      "gap": 3.4,
-      "grade": "B",
-      "ev": 2.4,
-      "side": "Syracuse Orange +5.5"
-     },
-     "Total": {
-      "fd": 146.5,
-      "ours": 140.4,
-      "gap": 6.1,
-      "grade": "A",
-      "ev": 2.9,
-      "side": "Under 146.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "Cleveland St Vikings @ Bowling Green Falcons",
-    "away": "Cleveland St Vikings",
-    "home": "Bowling Green Falcons",
-    "start": "2026-11-10T00:00:00Z",
-    "markets": {
-     "Spread": {
-      "fd": -12.5,
-      "ours": -28.8,
-      "gap": 16.3,
-      "grade": "A",
-      "ev": 17.4,
-      "side": "Bowling Green Falcons -12.5"
-     },
-     "Total": {
-      "fd": 154.5,
-      "ours": 164.2,
-      "gap": 9.7,
-      "grade": "A",
-      "ev": 13.2,
-      "side": "Over 154.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "South Carolina St Bulldogs @ Chicago St Cougars",
-    "away": "South Carolina St Bulldogs",
-    "home": "Chicago St Cougars",
-    "start": "2026-11-10T00:00:00Z",
-    "markets": {
-     "Spread": {
-      "fd": 1.5,
-      "ours": -21.2,
-      "gap": 22.7,
-      "grade": "A",
-      "ev": 34.3,
-      "side": "South Carolina St Bulldogs +1.5"
-     },
-     "Total": {
-      "fd": 144.5,
-      "ours": 136.5,
-      "gap": 8.0,
-      "grade": "A",
-      "ev": 4.8,
-      "side": "Under 144.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "Minnesota Golden Gophers @ Cincinnati Bearcats",
-    "away": "Minnesota Golden Gophers",
-    "home": "Cincinnati Bearcats",
-    "start": "2026-11-10T00:00:00Z",
-    "markets": {
-     "Spread": {
-      "fd": -6.5,
-      "ours": -9.2,
-      "gap": 2.7,
-      "grade": "",
-      "ev": -3.7,
-      "side": "Cincinnati Bearcats -6.5"
-     },
-     "Total": {
-      "fd": 144.5,
-      "ours": 127.7,
-      "gap": 16.8,
-      "grade": "A",
-      "ev": 20.3,
-      "side": "Under 144.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "North Dakota Fighting Hawks @ Clemson Tigers",
-    "away": "North Dakota Fighting Hawks",
-    "home": "Clemson Tigers",
-    "start": "2026-11-10T00:00:00Z",
-    "markets": {
-     "Total": {
-      "fd": 153.5,
-      "ours": 141.6,
-      "gap": 11.9,
-      "grade": "A",
-      "ev": 12.4,
-      "side": "Under 153.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "South Carolina Upstate Spartans @ Coastal Carolina Chanticleers",
-    "away": "South Carolina Upstate Spartans",
-    "home": "Coastal Carolina Chanticleers",
-    "start": "2026-11-10T00:00:00Z",
-    "markets": {
-     "Spread": {
-      "fd": 10.5,
-      "ours": 8.5,
-      "gap": 2.0,
-      "grade": "",
-      "ev": 1.9,
-      "side": "South Carolina Upstate Spartans +10.5"
-     },
-     "Total": {
-      "fd": 149.5,
-      "ours": 144.6,
-      "gap": 4.9,
-      "grade": "B",
-      "ev": 5.4,
-      "side": "Under 149.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "Stonehill Skyhawks @ Columbia Lions",
-    "away": "Stonehill Skyhawks",
-    "home": "Columbia Lions",
-    "start": "2026-11-10T00:00:00Z",
-    "markets": {
-     "Spread": {
-      "fd": -12.5,
-      "ours": -20.9,
-      "gap": 8.4,
-      "grade": "A",
-      "ev": 7.3,
-      "side": "Columbia Lions -12.5"
-     },
-     "Total": {
-      "fd": 144.5,
-      "ours": 136.5,
-      "gap": 8.0,
-      "grade": "B",
-      "ev": 1.9,
-      "side": "Under 144.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "Eastern Illinois Panthers @ Notre Dame Fighting Irish",
-    "away": "Eastern Illinois Panthers",
-    "home": "Notre Dame Fighting Irish",
-    "start": "2026-11-10T00:00:00Z",
-    "markets": {
-     "Total": {
-      "fd": 140.5,
-      "ours": 133.2,
-      "gap": 7.3,
-      "grade": "A",
-      "ev": 4.4,
-      "side": "Under 140.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "Florida Gulf Coast Eagles @ Georgia Bulldogs",
-    "away": "Florida Gulf Coast Eagles",
-    "home": "Georgia Bulldogs",
-    "start": "2026-11-10T00:00:00Z",
-    "markets": {
-     "Total": {
-      "fd": 161.5,
-      "ours": 157.9,
-      "gap": 3.6,
-      "grade": "",
-      "ev": -0.8,
-      "side": "Under 161.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "Grambling St Tigers @ Texas Longhorns",
-    "away": "Grambling St Tigers",
-    "home": "Texas Longhorns",
-    "start": "2026-11-10T00:00:00Z",
-    "markets": {
-     "Total": {
-      "fd": 154.5,
-      "ours": 157.8,
-      "gap": 3.3,
-      "grade": "",
-      "ev": -0.4,
-      "side": "Over 154.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "LIU Sharks @ Towson Tigers",
-    "away": "LIU Sharks",
-    "home": "Towson Tigers",
-    "start": "2026-11-10T00:00:00Z",
-    "markets": {
-     "Spread": {
-      "fd": 7.5,
-      "ours": 5.7,
-      "gap": 1.8,
-      "grade": "",
-      "ev": -0.2,
-      "side": "LIU Sharks +7.5"
-     },
-     "Total": {
-      "fd": 140.5,
-      "ours": 129.9,
-      "gap": 10.6,
-      "grade": "A",
-      "ev": 9.9,
-      "side": "Under 140.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "North Florida Ospreys @ Miami Hurricanes",
-    "away": "North Florida Ospreys",
-    "home": "Miami Hurricanes",
-    "start": "2026-11-10T00:00:00Z",
-    "markets": {
-     "Total": {
-      "fd": 164.5,
-      "ours": 164.2,
-      "gap": 0.3,
-      "grade": "",
-      "ev": -3.8,
-      "side": "Under 164.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "Radford Highlanders @ Tennessee Volunteers",
-    "away": "Radford Highlanders",
-    "home": "Tennessee Volunteers",
-    "start": "2026-11-10T00:00:00Z",
-    "markets": {
-     "Total": {
-      "fd": 153.5,
-      "ours": 142.3,
-      "gap": 11.2,
-      "grade": "A",
-      "ev": 9.7,
-      "side": "Under 153.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "Wagner Seahawks @ UConn Huskies",
-    "away": "Wagner Seahawks",
-    "home": "UConn Huskies",
-    "start": "2026-11-10T00:00:00Z",
-    "markets": {
-     "Total": {
-      "fd": 140.5,
-      "ours": 136.9,
-      "gap": 3.6,
-      "grade": "C",
-      "ev": 0.9,
-      "side": "Under 140.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "Oakland Golden Grizzlies @ Alabama Crimson Tide",
-    "away": "Oakland Golden Grizzlies",
-    "home": "Alabama Crimson Tide",
-    "start": "2026-11-10T00:30:00Z",
-    "markets": {
-     "Total": {
-      "fd": 170.5,
-      "ours": 181.5,
-      "gap": 11.0,
-      "grade": "A",
-      "ev": 15.1,
-      "side": "Over 170.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "Florida A&M Rattlers @ UAB Blazers",
-    "away": "Florida A&M Rattlers",
-    "home": "UAB Blazers",
-    "start": "2026-11-10T00:30:00Z",
-    "markets": {
-     "Total": {
-      "fd": 156.5,
-      "ours": 147.4,
-      "gap": 9.1,
-      "grade": "A",
-      "ev": 10.2,
-      "side": "Under 156.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "Jackson St Tigers @ Mississippi St Bulldogs",
-    "away": "Jackson St Tigers",
-    "home": "Mississippi St Bulldogs",
-    "start": "2026-11-10T00:30:00Z",
-    "markets": {
-     "Total": {
-      "fd": 155.5,
-      "ours": 143.9,
-      "gap": 11.6,
-      "grade": "A",
-      "ev": 9.8,
-      "side": "Under 155.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "Louisiana Tech Bulldogs @ LSU Tigers",
-    "away": "Louisiana Tech Bulldogs",
-    "home": "LSU Tigers",
-    "start": "2026-11-10T01:00:00Z",
-    "markets": {
-     "Total": {
-      "fd": 148.5,
-      "ours": 135.6,
-      "gap": 12.9,
-      "grade": "A",
-      "ev": 17.0,
-      "side": "Under 148.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "SIU-Edwardsville Cougars @ Missouri Tigers",
-    "away": "SIU-Edwardsville Cougars",
-    "home": "Missouri Tigers",
-    "start": "2026-11-10T01:00:00Z",
-    "markets": {
-     "Total": {
-      "fd": 148.5,
-      "ours": 137.5,
-      "gap": 11.0,
-      "grade": "A",
-      "ev": 8.6,
-      "side": "Under 148.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "North Alabama Lions @ Oklahoma Sooners",
-    "away": "North Alabama Lions",
-    "home": "Oklahoma Sooners",
-    "start": "2026-11-10T01:00:00Z",
-    "markets": {
-     "Total": {
-      "fd": 146.5,
-      "ours": 145.4,
-      "gap": 1.1,
-      "grade": "",
-      "ev": -4.9,
-      "side": "Under 146.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "Illinois St Redbirds @ Purdue Boilermakers",
-    "away": "Illinois St Redbirds",
-    "home": "Purdue Boilermakers",
-    "start": "2026-11-10T01:30:00Z",
-    "markets": {
-     "Spread": {
-      "fd": 15.5,
-      "ours": -3.1,
-      "gap": 18.6,
-      "grade": "A",
-      "ev": 28.2,
-      "side": "Illinois St Redbirds +15.5"
-     },
-     "Total": {
-      "fd": 144.5,
-      "ours": 148.2,
-      "gap": 3.7,
-      "grade": "",
-      "ev": -2.0,
-      "side": "Over 144.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "Alabama A&M Bulldogs @ DePaul Blue Demons",
-    "away": "Alabama A&M Bulldogs",
-    "home": "DePaul Blue Demons",
-    "start": "2026-11-10T02:00:00Z",
-    "markets": {
-     "Total": {
-      "fd": 139.5,
-      "ours": 140.6,
-      "gap": 1.1,
-      "grade": "",
-      "ev": -2.7,
-      "side": "Over 139.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "Appalachian St Mountaineers @ Auburn Tigers",
-    "away": "Appalachian St Mountaineers",
-    "home": "Auburn Tigers",
-    "start": "2026-11-10T02:00:00Z",
-    "markets": {
-     "Total": {
-      "fd": 145.5,
-      "ours": 138.9,
-      "gap": 6.6,
-      "grade": "A",
-      "ev": 4.6,
-      "side": "Under 145.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "Charlotte 49ers @ Seton Hall Pirates",
-    "away": "Charlotte 49ers",
-    "home": "Seton Hall Pirates",
-    "start": "2026-11-10T02:00:00Z",
-    "markets": {
-     "Spread": {
-      "fd": -4.5,
-      "ours": -11.0,
-      "gap": 6.5,
-      "grade": "A",
-      "ev": 2.9,
-      "side": "Seton Hall Pirates -4.5"
-     },
-     "Total": {
-      "fd": 131.5,
-      "ours": 128.2,
-      "gap": 3.3,
-      "grade": "",
-      "ev": -2.0,
-      "side": "Under 131.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "Eastern Washington Eagles @ Oregon St Beavers",
-    "away": "Eastern Washington Eagles",
-    "home": "Oregon St Beavers",
-    "start": "2026-11-10T02:30:00Z",
-    "markets": {
-     "Spread": {
-      "fd": 16.5,
-      "ours": 12.6,
-      "gap": 3.9,
-      "grade": "C",
-      "ev": 0.2,
-      "side": "Eastern Washington Eagles +16.5"
-     },
-     "Total": {
-      "fd": 161.5,
-      "ours": 149.3,
-      "gap": 12.2,
-      "grade": "A",
-      "ev": 13.1,
-      "side": "Under 161.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "Rice Owls @ Stanford Cardinal",
-    "away": "Rice Owls",
-    "home": "Stanford Cardinal",
-    "start": "2026-11-10T03:00:00Z",
-    "markets": {
-     "Spread": {
-      "fd": 17.5,
-      "ours": 15.9,
-      "gap": 1.6,
-      "grade": "",
-      "ev": -1.4,
-      "side": "Rice Owls +17.5"
-     },
-     "Total": {
-      "fd": 145.5,
-      "ours": 144.5,
-      "gap": 1.0,
-      "grade": "",
-      "ev": 0.3,
-      "side": "Under 145.5"
-     }
-    }
-   },
-   {
-    "sport": "NCAAM",
-    "game": "Portland Pilots @ Hawai'i Rainbow Warriors",
-    "away": "Portland Pilots",
-    "home": "Hawai'i Rainbow Warriors",
-    "start": "2026-11-10T04:59:00Z",
-    "markets": {
-     "Spread": {
-      "fd": -7.5,
-      "ours": -12.0,
-      "gap": 4.5,
-      "grade": "A",
-      "ev": 4.4,
-      "side": "Hawai'i Rainbow Warriors -7.5"
-     },
-     "Total": {
-      "fd": 157.5,
-      "ours": 160.5,
-      "gap": 3.0,
-      "grade": "",
-      "ev": -4.0,
-      "side": "Over 157.5"
-     }
+    },
+    "prop_lean": {
+     "ev": 0.1,
+     "pick": "Bijan Robinson Over 25.5 Rec Yds",
+     "price": -113,
+     "src": "Pinnacle"
     }
    },
    {
     "sport": "NFL",
-    "game": "Buffalo Bills @ Minnesota Vikings",
-    "away": "Buffalo Bills",
-    "home": "Minnesota Vikings",
-    "start": "2026-11-10T01:15:00Z",
+    "game": "Baltimore Ravens @ Pittsburgh Steelers",
+    "away": "Baltimore Ravens",
+    "home": "Pittsburgh Steelers",
+    "start": "2026-12-20T18:00:00Z",
     "markets": {
      "Spread": {
-      "fd": -3.0,
-      "ours": -3.7,
+      "fd": -2.5,
+      "ours": -4.9,
+      "gap": 2.4,
+      "grade": "",
+      "ev": -1.2,
+      "side": "Pittsburgh Steelers -2.5"
+     }
+    },
+    "prop_lean": {
+     "ev": 1.6,
+     "pick": "Rico Dowdle Over 1.5 Rec",
+     "price": -108,
+     "src": "Pinnacle"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "Cincinnati Bengals @ Carolina Panthers",
+    "away": "Cincinnati Bengals",
+    "home": "Carolina Panthers",
+    "start": "2026-12-20T18:00:00Z",
+    "markets": {
+     "Spread": {
+      "fd": 3.5,
+      "ours": 2.8,
       "gap": 0.7,
       "grade": "",
-      "ev": -2.9,
-      "side": "Buffalo Bills -3"
+      "ev": -2.4,
+      "side": "Carolina Panthers +3.5"
      }
+    },
+    "prop_lean": {
+     "ev": 1.6,
+     "pick": "Jonathon Brooks Over 6.5 Rec Yds",
+     "price": -113,
+     "src": "Pinnacle"
     }
    },
    {
-    "sport": "NHL",
-    "game": "New York Rangers @ Edmonton Oilers",
-    "away": "New York Rangers",
-    "home": "Edmonton Oilers",
-    "start": "2026-11-10T01:10:00Z",
+    "sport": "NFL",
+    "game": "Cleveland Browns @ New York Giants",
+    "away": "Cleveland Browns",
+    "home": "New York Giants",
+    "start": "2026-12-20T18:00:00Z",
     "markets": {
-     "Moneyline": {
-      "fd": -160,
-      "ours": null,
-      "gap": 3.9,
+     "Spread": {
+      "fd": -2.5,
+      "ours": -3.7,
+      "gap": 1.2,
       "grade": "",
-      "ev": -0.6,
-      "side": "Edmonton Oilers ML"
-     },
-     "Total": {
-      "fd": 6.5,
-      "ours": 6.5,
-      "gap": 0.02,
-      "grade": "",
-      "ev": -3.2,
-      "side": "Under 6.5"
+      "ev": -3.0,
+      "side": "New York Giants -2.5"
      }
+    },
+    "prop_lean": {
+     "ev": 1.2,
+     "pick": "Isaiah Likely Over 49.5 Rec Yds",
+     "price": -113,
+     "src": "Pinnacle"
     }
    },
    {
-    "sport": "NHL",
-    "game": "Philadelphia Flyers @ Vancouver Canucks",
-    "away": "Philadelphia Flyers",
-    "home": "Vancouver Canucks",
-    "start": "2026-11-10T02:40:00Z",
+    "sport": "NFL",
+    "game": "Miami Dolphins @ Green Bay Packers",
+    "away": "Miami Dolphins",
+    "home": "Green Bay Packers",
+    "start": "2026-12-20T18:00:00Z",
     "markets": {
-     "Moneyline": {
-      "fd": -137,
-      "ours": null,
-      "gap": 0.1,
+     "Spread": {
+      "fd": 13.5,
+      "ours": 12.4,
+      "gap": 1.1,
       "grade": "",
-      "ev": -3.5,
-      "side": "Philadelphia Flyers ML"
-     },
-     "Total": {
-      "fd": 6.5,
-      "ours": 6.1,
-      "gap": 0.36,
-      "grade": "",
-      "ev": -1.9,
-      "side": "Under 6.5"
+      "ev": -1.3,
+      "side": "Miami Dolphins +13.5"
      }
+    },
+    "prop_lean": {
+     "ev": 3.3,
+     "pick": "Josh Jacobs Over 65.5 Rush Yds",
+     "price": -113,
+     "src": "Pinnacle"
     }
    },
    {
-    "sport": "NHL",
-    "game": "New York Islanders @ San Jose Sharks",
-    "away": "New York Islanders",
-    "home": "San Jose Sharks",
-    "start": "2026-11-10T03:10:00Z",
+    "sport": "NFL",
+    "game": "Jacksonville Jaguars @ Houston Texans",
+    "away": "Jacksonville Jaguars",
+    "home": "Houston Texans",
+    "start": "2026-12-20T18:00:00Z",
     "markets": {
-     "Moneyline": {
-      "fd": 116,
-      "ours": null,
-      "gap": 3.8,
+     "Spread": {
+      "fd": -3.5,
+      "ours": -4.0,
+      "gap": 0.5,
       "grade": "",
-      "ev": -4.7,
-      "side": "San Jose Sharks ML"
-     },
-     "Total": {
-      "fd": 6.5,
-      "ours": 6.3,
-      "gap": 0.19,
-      "grade": "",
-      "ev": -2.6,
-      "side": "Under 6.5"
+      "ev": -4.2,
+      "side": "Houston Texans -3.5"
      }
+    },
+    "prop_lean": {
+     "ev": 1.7,
+     "pick": "Parker Washington Under 3.5 Rec",
+     "price": 124,
+     "src": "Pinnacle"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "Indianapolis Colts @ Tennessee Titans",
+    "away": "Indianapolis Colts",
+    "home": "Tennessee Titans",
+    "start": "2026-12-20T18:00:00Z",
+    "markets": {
+     "Spread": {
+      "fd": 1.5,
+      "ours": -2.0,
+      "gap": 3.5,
+      "grade": "",
+      "ev": -0.8,
+      "side": "Indianapolis Colts +1.5"
+     }
+    },
+    "prop_lean": {
+     "ev": 4.4,
+     "pick": "Ashton Dulin Over 1.5 Rec",
+     "price": 182,
+     "src": "Pinnacle"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "New Orleans Saints @ Tampa Bay Buccaneers",
+    "away": "New Orleans Saints",
+    "home": "Tampa Bay Buccaneers",
+    "start": "2026-12-20T18:00:00Z",
+    "markets": {
+     "Spread": {
+      "fd": -6.5,
+      "ours": -8.1,
+      "gap": 1.6,
+      "grade": "",
+      "ev": -2.7,
+      "side": "Tampa Bay Buccaneers -6.5"
+     }
+    },
+    "prop_lean": {
+     "ev": 0.7,
+     "pick": "Emeka Egbuka Under 4.5 Rec",
+     "price": -158,
+     "src": "Pinnacle"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "New York Jets @ Arizona Cardinals",
+    "away": "New York Jets",
+    "home": "Arizona Cardinals",
+    "start": "2026-12-20T21:05:00Z",
+    "markets": {
+     "Spread": {
+      "fd": 4.5,
+      "ours": 3.1,
+      "gap": 1.4,
+      "grade": "",
+      "ev": -2.1,
+      "side": "Arizona Cardinals +4.5"
+     }
+    },
+    "prop_lean": {
+     "ev": -1.0,
+     "pick": "Simi Fehoko Under 2.5 Rec",
+     "price": -180,
+     "src": "Pinnacle"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "Dallas Cowboys @ Los Angeles Rams",
+    "away": "Dallas Cowboys",
+    "home": "Los Angeles Rams",
+    "start": "2026-12-20T21:25:00Z",
+    "markets": {
+     "Spread": {
+      "fd": -3.5,
+      "ours": -4.8,
+      "gap": 1.3,
+      "grade": "",
+      "ev": -3.4,
+      "side": "Los Angeles Rams -3.5"
+     }
+    },
+    "prop_lean": {
+     "ev": 1.8,
+     "pick": "Tyler Higbee Under 3.5 Rec",
+     "price": -108,
+     "src": "Pinnacle"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "Denver Broncos @ Las Vegas Raiders",
+    "away": "Denver Broncos",
+    "home": "Las Vegas Raiders",
+    "start": "2026-12-20T21:25:00Z",
+    "markets": {
+     "Spread": {
+      "fd": -6.5,
+      "ours": -9.1,
+      "gap": 2.6,
+      "grade": "",
+      "ev": -5.6,
+      "side": "Denver Broncos -6.5"
+     }
+    },
+    "prop_lean": {
+     "ev": 2.9,
+     "pick": "Adam Trautman Under 6.5 Rec Yds",
+     "price": -113,
+     "src": "Pinnacle"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "Detroit Lions @ Minnesota Vikings",
+    "away": "Detroit Lions",
+    "home": "Minnesota Vikings",
+    "start": "2026-12-21T01:20:00Z",
+    "markets": {
+     "Spread": {
+      "fd": 4.5,
+      "ours": 0.4,
+      "gap": 4.1,
+      "grade": "C",
+      "ev": 0.7,
+      "side": "Detroit Lions +4.5"
+     }
+    },
+    "prop_lean": {
+     "ev": 2.0,
+     "pick": "T.J. Hockenson Under 43.5 Rec Yds",
+     "price": -113,
+     "src": "Pinnacle"
     }
    }
   ]
