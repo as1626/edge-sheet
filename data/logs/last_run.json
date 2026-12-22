@@ -1,11 +1,8 @@
 {
  "cmd": "grade",
  "ok": true,
- "at": "2026-12-22T01:29:53.548133+00:00",
+ "at": "2026-12-22T02:21:56.156345+00:00",
  "log": [
-  "auto -> grade (20:29 ET)",
-  "graded Detroit Lions +4.5: won +0.00u",
-  "graded Miami Dolphins ML: lost -0.07u",
-  "graded Arizona Cardinals ML: lost -0.18u"
+  "auto -> grade (21:21 ET)"
  ]
 }
