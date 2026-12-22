@@ -7890,9 +7890,9 @@
    "market_signal": "neutral",
    "close_line": null,
    "close_src": null,
-   "status": "pending",
-   "score": null,
-   "result_units": null,
+   "status": "won",
+   "score": "Detroit Lions 27, Minnesota Vikings 24",
+   "result_units": 0.0,
    "note": "Tracked until this model is validated"
   },
   {
@@ -7922,9 +7922,9 @@
    "market_signal": "neutral",
    "close_line": null,
    "close_src": null,
-   "status": "pending",
-   "score": null,
-   "result_units": null
+   "status": "lost",
+   "score": "Miami Dolphins 7, Green Bay Packers 28",
+   "result_units": -0.07
   },
   {
    "id": "2026-12-20|New York Jets @ Arizona Cardinals|Moneyline|home|scan",
@@ -7953,9 +7953,9 @@
    "market_signal": "neutral",
    "close_line": null,
    "close_src": null,
-   "status": "pending",
-   "score": null,
-   "result_units": null
+   "status": "lost",
+   "score": "New York Jets 35, Arizona Cardinals 14",
+   "result_units": -0.18
   },
   {
    "id": "2026-12-20|Ashton Dulin|receptions|scan",
@@ -7987,9 +7987,9 @@
    "market_signal": "neutral",
    "close_line": null,
    "close_src": null,
-   "status": "pending",
-   "score": null,
-   "result_units": null
+   "status": "lost",
+   "score": "Ashton Dulin: 1 RECEPTIONS",
+   "result_units": -0.25
   }
  ],
  "snapshots": [
@@ -8006,7 +8006,7 @@
    "note": "Voided 15 plays added by the 8:49 PM card run after their games had started (live odds priced as pregame). Bug fixed: started games are now excluded everywhere."
   }
  ],
- "updated_label": "Sun Dec 20 \u00b7 9:41 AM ET",
+ "updated_label": "Mon Dec 21 \u00b7 8:29 PM ET",
  "slate_date": "2026-12-20",
  "slate_label": "Sun Dec 20",
  "run_note": "Props skipped: 33 Odds API credits left (floor 120).",
