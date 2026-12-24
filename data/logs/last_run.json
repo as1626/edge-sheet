@@ -1,23 +1,23 @@
 {
  "cmd": "card",
  "ok": true,
- "at": "2026-12-24T19:51:16.597481+00:00",
+ "at": "2026-12-24T23:29:44.493798+00:00",
  "log": [
-  "auto -> card (14:51 ET)",
-  "odds basketball_nba: 0 pregame games, credits remaining 314",
+  "auto -> card (18:29 ET)",
+  "odds basketball_nba: 0 pregame games, credits remaining 308",
   "no NBA games today",
-  "odds icehockey_nhl: 0 pregame games, credits remaining 314",
+  "odds icehockey_nhl: 0 pregame games, credits remaining 308",
   "NHL: no games",
-  "odds americanfootball_nfl: 16 pregame games, credits remaining 311",
-  "price scan NFL: 0 flags",
+  "odds americanfootball_nfl: 16 pregame games, credits remaining 305",
+  "price scan NFL: 1 flags",
   "FPI nfl: 32 teams ('San Francisco 49ers', {'fpi': 8.665, 'g': 14.0})",
-  "NFL model: 16 priced, 0 A/B",
-  "odds americanfootball_ncaaf: 7 pregame games, credits remaining 308",
+  "NFL model: 16 priced, 1 A/B",
+  "odds americanfootball_ncaaf: 8 pregame games, credits remaining 302",
   "price scan NCAAF: 0 flags",
   "FPI college-football: 138 teams ('Georgia Bulldogs', {'fpi': 30.669, 'g': 13.0})",
-  "NCAAF model: 7 priced, 4 A/B",
-  "odds basketball_ncaab: 0 pregame games, credits remaining 308",
+  "NCAAF model: 8 priced, 3 A/B",
+  "odds basketball_ncaab: 0 pregame games, credits remaining 302",
   "NCAAM: no games",
-  "multi: 7 model plays, 0 price plays, credits 308"
+  "multi: 6 model plays, 1 price plays, credits 302"
  ]
 }
