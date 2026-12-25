@@ -1,23 +1,8 @@
 {
- "cmd": "card",
+ "cmd": "grade",
  "ok": true,
- "at": "2026-12-24T23:29:44.493798+00:00",
+ "at": "2026-12-25T00:38:36.131561+00:00",
  "log": [
-  "auto -> card (18:29 ET)",
-  "odds basketball_nba: 0 pregame games, credits remaining 308",
-  "no NBA games today",
-  "odds icehockey_nhl: 0 pregame games, credits remaining 308",
-  "NHL: no games",
-  "odds americanfootball_nfl: 16 pregame games, credits remaining 305",
-  "price scan NFL: 1 flags",
-  "FPI nfl: 32 teams ('San Francisco 49ers', {'fpi': 8.665, 'g': 14.0})",
-  "NFL model: 16 priced, 1 A/B",
-  "odds americanfootball_ncaaf: 8 pregame games, credits remaining 302",
-  "price scan NCAAF: 0 flags",
-  "FPI college-football: 138 teams ('Georgia Bulldogs', {'fpi': 30.669, 'g': 13.0})",
-  "NCAAF model: 8 priced, 3 A/B",
-  "odds basketball_ncaab: 0 pregame games, credits remaining 302",
-  "NCAAM: no games",
-  "multi: 6 model plays, 1 price plays, credits 302"
+  "auto -> grade (19:38 ET)"
  ]
 }
