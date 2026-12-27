@@ -7992,72 +7992,6 @@
    "result_units": -0.25
   },
   {
-   "id": "2026-12-27|Tampa Bay Buccaneers @ Atlanta Falcons|Spread",
-   "date": "2026-12-27",
-   "start": "2026-12-27T18:00:00Z",
-   "sport": "NFL",
-   "engine": "Team model",
-   "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
-   "away": "Tampa Bay Buccaneers",
-   "home": "Atlanta Falcons",
-   "market": "Spread",
-   "pick": "Tampa Bay Buccaneers -3",
-   "pick_team": "Tampa Bay Buccaneers",
-   "side": "away",
-   "line": -3.0,
-   "price": -105,
-   "grade": "B",
-   "stake": 0.0,
-   "model_line": -6.9,
-   "fair_line": -3.7,
-   "pinnacle_open": -2.7,
-   "ev_pct": 1.8,
-   "gap": 3.9,
-   "why": "Ratings +8.4 \u00b7 Home -1.5",
-   "projection": "FPI Atlanta Falcons -8.0, Tampa Bay Buccaneers +0.3",
-   "signals": [],
-   "market_signal": "neutral",
-   "close_line": null,
-   "close_src": null,
-   "status": "pending",
-   "score": null,
-   "result_units": null,
-   "note": "Tracked until this model is validated"
-  },
-  {
-   "id": "2026-12-27|Jacksonville Jaguars @ Dallas Cowboys|Spread",
-   "date": "2026-12-27",
-   "start": "2026-12-28T01:20:00Z",
-   "sport": "NFL",
-   "engine": "Team model",
-   "game": "Jacksonville Jaguars @ Dallas Cowboys",
-   "away": "Jacksonville Jaguars",
-   "home": "Dallas Cowboys",
-   "market": "Spread",
-   "pick": "Dallas Cowboys +3.5",
-   "pick_team": "Dallas Cowboys",
-   "side": "home",
-   "line": 3.5,
-   "price": -105,
-   "grade": "C",
-   "stake": 0.0,
-   "model_line": 0.3,
-   "fair_line": 2.9,
-   "pinnacle_open": 3.8,
-   "ev_pct": 0.9,
-   "gap": 3.2,
-   "why": "Ratings -1.8 \u00b7 Home +1.5",
-   "projection": "FPI Dallas Cowboys +1.0, Jacksonville Jaguars +2.9",
-   "signals": [],
-   "market_signal": "neutral",
-   "close_line": null,
-   "close_src": null,
-   "status": "pending",
-   "score": null,
-   "result_units": null,
-   "note": "Tracked until this model is validated"
-  },
-  {
    "id": "2026-12-26|James Madison Dukes @ Pittsburgh Panthers|Spread",
    "date": "2026-12-26",
    "start": "2026-12-26T19:00:00Z",
@@ -8157,39 +8091,6 @@
    "note": "Tracked until this model is validated"
   },
   {
-   "id": "2026-12-28|Army Black Knights @ Virginia Tech Hokies|Spread",
-   "date": "2026-12-28",
-   "start": "2026-12-28T19:00:00Z",
-   "sport": "NCAAF",
-   "engine": "Team model",
-   "game": "Army Black Knights @ Virginia Tech Hokies",
-   "away": "Army Black Knights",
-   "home": "Virginia Tech Hokies",
-   "market": "Spread",
-   "pick": "Virginia Tech Hokies -1.5",
-   "pick_team": "Virginia Tech Hokies",
-   "side": "home",
-   "line": -1.5,
-   "price": -110,
-   "grade": "C",
-   "stake": 0.0,
-   "model_line": -6.2,
-   "fair_line": -2.8,
-   "pinnacle_open": -1.6,
-   "ev_pct": 1.4,
-   "gap": 4.7,
-   "why": "Ratings +3.7 \u00b7 Home +2.5",
-   "projection": "FPI Virginia Tech Hokies +1.1, Army Black Knights -2.6",
-   "signals": [],
-   "market_signal": "neutral",
-   "close_line": null,
-   "close_src": null,
-   "status": "pending",
-   "score": null,
-   "result_units": null,
-   "note": "Tracked until this model is validated"
-  },
-  {
    "id": "2026-12-27|Cleveland Browns @ Baltimore Ravens|Moneyline|home|scan",
    "date": "2026-12-27",
    "start": "2026-12-27T18:00:00Z",
@@ -8219,6 +8120,73 @@
    "status": "pending",
    "score": null,
    "result_units": null
+  },
+  {
+   "id": "2026-12-27|New England Patriots @ New York Jets|Spread",
+   "date": "2026-12-27",
+   "start": "2026-12-27T18:00:00Z",
+   "sport": "NFL",
+   "engine": "Team model",
+   "game": "New England Patriots @ New York Jets",
+   "away": "New England Patriots",
+   "home": "New York Jets",
+   "market": "Spread",
+   "pick": "New England Patriots +2.5",
+   "pick_team": "New England Patriots",
+   "side": "away",
+   "line": 2.5,
+   "price": -105,
+   "grade": "C",
+   "stake": 0.0,
+   "model_line": 0.6,
+   "fair_line": 2.0,
+   "pinnacle_open": 2.4,
+   "ev_pct": 0.7,
+   "gap": 1.9,
+   "why": "Ratings +0.9 \u00b7 Home -1.5",
+   "projection": "FPI New York Jets -3.8, New England Patriots -2.9",
+   "signals": [],
+   "market_signal": "neutral",
+   "close_line": null,
+   "close_src": null,
+   "status": "pending",
+   "score": null,
+   "result_units": null,
+   "note": "Tracked until this model is validated"
+  },
+  {
+   "id": "2026-12-27|Elic Ayomanor|receptions|scan",
+   "date": "2026-12-27",
+   "start": "2026-12-27T21:05:00Z",
+   "sport": "NFL",
+   "engine": "Price edge",
+   "game": "Tennessee Titans @ Las Vegas Raiders",
+   "away": "Tennessee Titans",
+   "home": "Las Vegas Raiders",
+   "market": "Prop",
+   "player": "Elic Ayomanor",
+   "stat": "receptions",
+   "side": "Under",
+   "pick": "Elic Ayomanor Under 4.5 Rec",
+   "pick_team": null,
+   "event_id": "29425f5c68826d615277cf9be2b82e00",
+   "line": 4.5,
+   "price": -136,
+   "grade": "Price",
+   "stake": 0.25,
+   "model_line": null,
+   "fair_line": null,
+   "pinnacle_open": null,
+   "ev_pct": 5.1,
+   "gap": null,
+   "why": "Pinnacle no-vig fair -154 (60.6%) vs FanDuel -136",
+   "signals": [],
+   "market_signal": "neutral",
+   "close_line": null,
+   "close_src": null,
+   "status": "pending",
+   "score": null,
+   "result_units": null
   }
  ],
  "snapshots": [
@@ -8235,11 +8203,11 @@
    "note": "Voided 15 plays added by the 8:49 PM card run after their games had started (live odds priced as pregame). Bug fixed: started games are now excluded everywhere."
   }
  ],
- "updated_label": "Fri Dec 25 \u00b7 7:29 PM ET",
- "slate_date": "2026-12-24",
- "slate_label": "Thu Dec 24",
+ "updated_label": "Sun Dec 27 \u00b7 10:29 AM ET",
+ "slate_date": "2026-12-27",
+ "slate_label": "Sun Dec 27",
  "run_note": "Props skipped: 33 Odds API credits left (floor 120).",
- "credits": "344",
+ "credits": "230",
  "holds": [],
  "voided": [
   {
@@ -8334,281 +8302,212 @@
   }
  ],
  "games": {
-  "date": "2026-12-20",
+  "date": "2026-12-27",
   "rows": [
    {
     "sport": "NFL",
-    "game": "Atlanta Falcons @ Washington Commanders",
-    "away": "Atlanta Falcons",
-    "home": "Washington Commanders",
-    "start": "2026-12-20T18:00:00Z",
+    "game": "Arizona Cardinals @ New Orleans Saints",
+    "away": "Arizona Cardinals",
+    "home": "New Orleans Saints",
+    "start": "2026-12-27T18:00:00Z",
     "markets": {
      "Spread": {
-      "fd": -5.5,
-      "ours": -7.6,
-      "gap": 2.1,
+      "fd": -7.0,
+      "ours": -7.1,
+      "gap": 0.1,
       "grade": "",
-      "ev": -1.2,
-      "side": "Washington Commanders -5.5"
+      "ev": -3.6,
+      "side": "New Orleans Saints -7"
      }
     },
     "prop_lean": {
-     "ev": 0.1,
-     "pick": "Bijan Robinson Over 25.5 Rec Yds",
-     "price": -113,
-     "src": "Pinnacle"
-    }
-   },
-   {
-    "sport": "NFL",
-    "game": "Baltimore Ravens @ Pittsburgh Steelers",
-    "away": "Baltimore Ravens",
-    "home": "Pittsburgh Steelers",
-    "start": "2026-12-20T18:00:00Z",
-    "markets": {
-     "Spread": {
-      "fd": -2.5,
-      "ours": -4.9,
-      "gap": 2.4,
-      "grade": "",
-      "ev": -1.2,
-      "side": "Pittsburgh Steelers -2.5"
-     }
-    },
-    "prop_lean": {
-     "ev": 1.6,
-     "pick": "Rico Dowdle Over 1.5 Rec",
+     "ev": 0.3,
+     "pick": "Jordyn Tyson Under 3.5 Rec",
      "price": -108,
      "src": "Pinnacle"
     }
    },
    {
     "sport": "NFL",
-    "game": "Cincinnati Bengals @ Carolina Panthers",
-    "away": "Cincinnati Bengals",
-    "home": "Carolina Panthers",
-    "start": "2026-12-20T18:00:00Z",
+    "game": "Tampa Bay Buccaneers @ Atlanta Falcons",
+    "away": "Tampa Bay Buccaneers",
+    "home": "Atlanta Falcons",
+    "start": "2026-12-27T18:00:00Z",
     "markets": {
      "Spread": {
-      "fd": 3.5,
-      "ours": 2.8,
-      "gap": 0.7,
+      "fd": -3.5,
+      "ours": -6.7,
+      "gap": 3.2,
       "grade": "",
-      "ev": -2.4,
-      "side": "Carolina Panthers +3.5"
+      "ev": -1.2,
+      "side": "Tampa Bay Buccaneers -3.5"
      }
     },
     "prop_lean": {
-     "ev": 1.6,
-     "pick": "Jonathon Brooks Over 6.5 Rec Yds",
+     "ev": 1.1,
+     "pick": "Emeka Egbuka Over 36.5 Rec Yds",
      "price": -113,
      "src": "Pinnacle"
     }
    },
    {
     "sport": "NFL",
-    "game": "Cleveland Browns @ New York Giants",
+    "game": "Cleveland Browns @ Baltimore Ravens",
     "away": "Cleveland Browns",
-    "home": "New York Giants",
-    "start": "2026-12-20T18:00:00Z",
+    "home": "Baltimore Ravens",
+    "start": "2026-12-27T18:00:00Z",
     "markets": {
      "Spread": {
-      "fd": -2.5,
-      "ours": -3.7,
-      "gap": 1.2,
+      "fd": 3.0,
+      "ours": 0.8,
+      "gap": 2.2,
       "grade": "",
-      "ev": -3.0,
-      "side": "New York Giants -2.5"
-     }
-    },
-    "prop_lean": {
-     "ev": 1.2,
-     "pick": "Isaiah Likely Over 49.5 Rec Yds",
-     "price": -113,
-     "src": "Pinnacle"
-    }
-   },
-   {
-    "sport": "NFL",
-    "game": "Miami Dolphins @ Green Bay Packers",
-    "away": "Miami Dolphins",
-    "home": "Green Bay Packers",
-    "start": "2026-12-20T18:00:00Z",
-    "markets": {
-     "Spread": {
-      "fd": 13.5,
-      "ours": 12.4,
-      "gap": 1.1,
-      "grade": "",
-      "ev": -1.3,
-      "side": "Miami Dolphins +13.5"
-     }
-    },
-    "prop_lean": {
-     "ev": 3.3,
-     "pick": "Josh Jacobs Over 65.5 Rush Yds",
-     "price": -113,
-     "src": "Pinnacle"
-    }
-   },
-   {
-    "sport": "NFL",
-    "game": "Jacksonville Jaguars @ Houston Texans",
-    "away": "Jacksonville Jaguars",
-    "home": "Houston Texans",
-    "start": "2026-12-20T18:00:00Z",
-    "markets": {
-     "Spread": {
-      "fd": -3.5,
-      "ours": -4.0,
-      "gap": 0.5,
-      "grade": "",
-      "ev": -4.2,
-      "side": "Houston Texans -3.5"
-     }
-    },
-    "prop_lean": {
-     "ev": 1.7,
-     "pick": "Parker Washington Under 3.5 Rec",
-     "price": 124,
-     "src": "Pinnacle"
-    }
-   },
-   {
-    "sport": "NFL",
-    "game": "Indianapolis Colts @ Tennessee Titans",
-    "away": "Indianapolis Colts",
-    "home": "Tennessee Titans",
-    "start": "2026-12-20T18:00:00Z",
-    "markets": {
-     "Spread": {
-      "fd": 1.5,
-      "ours": -2.0,
-      "gap": 3.5,
-      "grade": "",
-      "ev": -0.8,
-      "side": "Indianapolis Colts +1.5"
-     }
-    },
-    "prop_lean": {
-     "ev": 4.4,
-     "pick": "Ashton Dulin Over 1.5 Rec",
-     "price": 182,
-     "src": "Pinnacle"
-    }
-   },
-   {
-    "sport": "NFL",
-    "game": "New Orleans Saints @ Tampa Bay Buccaneers",
-    "away": "New Orleans Saints",
-    "home": "Tampa Bay Buccaneers",
-    "start": "2026-12-20T18:00:00Z",
-    "markets": {
-     "Spread": {
-      "fd": -6.5,
-      "ours": -8.1,
-      "gap": 1.6,
-      "grade": "",
-      "ev": -2.7,
-      "side": "Tampa Bay Buccaneers -6.5"
-     }
-    },
-    "prop_lean": {
-     "ev": 0.7,
-     "pick": "Emeka Egbuka Under 4.5 Rec",
-     "price": -158,
-     "src": "Pinnacle"
-    }
-   },
-   {
-    "sport": "NFL",
-    "game": "New York Jets @ Arizona Cardinals",
-    "away": "New York Jets",
-    "home": "Arizona Cardinals",
-    "start": "2026-12-20T21:05:00Z",
-    "markets": {
-     "Spread": {
-      "fd": 4.5,
-      "ours": 3.1,
-      "gap": 1.4,
-      "grade": "",
-      "ev": -2.1,
-      "side": "Arizona Cardinals +4.5"
-     }
-    },
-    "prop_lean": {
-     "ev": -1.0,
-     "pick": "Simi Fehoko Under 2.5 Rec",
-     "price": -180,
-     "src": "Pinnacle"
-    }
-   },
-   {
-    "sport": "NFL",
-    "game": "Dallas Cowboys @ Los Angeles Rams",
-    "away": "Dallas Cowboys",
-    "home": "Los Angeles Rams",
-    "start": "2026-12-20T21:25:00Z",
-    "markets": {
-     "Spread": {
-      "fd": -3.5,
-      "ours": -4.8,
-      "gap": 1.3,
-      "grade": "",
-      "ev": -3.4,
-      "side": "Los Angeles Rams -3.5"
-     }
-    },
-    "prop_lean": {
-     "ev": 1.8,
-     "pick": "Tyler Higbee Under 3.5 Rec",
-     "price": -108,
-     "src": "Pinnacle"
-    }
-   },
-   {
-    "sport": "NFL",
-    "game": "Denver Broncos @ Las Vegas Raiders",
-    "away": "Denver Broncos",
-    "home": "Las Vegas Raiders",
-    "start": "2026-12-20T21:25:00Z",
-    "markets": {
-     "Spread": {
-      "fd": -6.5,
-      "ours": -9.1,
-      "gap": 2.6,
-      "grade": "",
-      "ev": -5.6,
-      "side": "Denver Broncos -6.5"
+      "ev": -3.6,
+      "side": "Cleveland Browns +3"
      }
     },
     "prop_lean": {
      "ev": 2.9,
-     "pick": "Adam Trautman Under 6.5 Rec Yds",
+     "pick": "Shedeur Sanders Over 25.5 Rush Yds",
      "price": -113,
      "src": "Pinnacle"
     }
    },
    {
     "sport": "NFL",
-    "game": "Detroit Lions @ Minnesota Vikings",
-    "away": "Detroit Lions",
-    "home": "Minnesota Vikings",
-    "start": "2026-12-21T01:20:00Z",
+    "game": "Carolina Panthers @ Pittsburgh Steelers",
+    "away": "Carolina Panthers",
+    "home": "Pittsburgh Steelers",
+    "start": "2026-12-27T18:00:00Z",
     "markets": {
      "Spread": {
-      "fd": 4.5,
-      "ours": 0.4,
-      "gap": 4.1,
-      "grade": "C",
-      "ev": 0.7,
-      "side": "Detroit Lions +4.5"
+      "fd": -3.0,
+      "ours": -3.9,
+      "gap": 0.9,
+      "grade": "",
+      "ev": -5.1,
+      "side": "Carolina Panthers -3"
      }
     },
     "prop_lean": {
-     "ev": 2.0,
-     "pick": "T.J. Hockenson Under 43.5 Rec Yds",
+     "ev": 3.7,
+     "pick": "Roman Wilson Under 5.5 Rec Yds",
+     "price": -104,
+     "src": "Pinnacle"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "Los Angeles Chargers @ Miami Dolphins",
+    "away": "Los Angeles Chargers",
+    "home": "Miami Dolphins",
+    "start": "2026-12-27T18:00:00Z",
+    "markets": {
+     "Spread": {
+      "fd": 3.5,
+      "ours": 2.3,
+      "gap": 1.2,
+      "grade": "",
+      "ev": -2.3,
+      "side": "Miami Dolphins +3.5"
+     }
+    },
+    "prop_lean": {
+     "ev": 2.1,
+     "pick": "Justin Herbert Over 221.5 Pass Yds",
      "price": -113,
+     "src": "Pinnacle"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "New England Patriots @ New York Jets",
+    "away": "New England Patriots",
+    "home": "New York Jets",
+    "start": "2026-12-27T18:00:00Z",
+    "markets": {
+     "Spread": {
+      "fd": 2.5,
+      "ours": 0.6,
+      "gap": 1.9,
+      "grade": "C",
+      "ev": 0.7,
+      "side": "New England Patriots +2.5"
+     }
+    },
+    "prop_lean": {
+     "ev": 1.3,
+     "pick": "Romeo Doubs Under 2.5 Rec",
+     "price": -160,
+     "src": "Pinnacle"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "Tennessee Titans @ Las Vegas Raiders",
+    "away": "Tennessee Titans",
+    "home": "Las Vegas Raiders",
+    "start": "2026-12-27T21:05:00Z",
+    "markets": {
+     "Spread": {
+      "fd": 3.0,
+      "ours": -0.1,
+      "gap": 3.1,
+      "grade": "",
+      "ev": -4.7,
+      "side": "Tennessee Titans +3"
+     }
+    },
+    "prop_lean": {
+     "ev": 5.1,
+     "pick": "Elic Ayomanor Under 4.5 Rec",
+     "price": -136,
+     "src": "Pinnacle"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "San Francisco 49ers @ Kansas City Chiefs",
+    "away": "San Francisco 49ers",
+    "home": "Kansas City Chiefs",
+    "start": "2026-12-27T21:25:00Z",
+    "markets": {
+     "Spread": {
+      "fd": 2.5,
+      "ours": 2.4,
+      "gap": 0.1,
+      "grade": "",
+      "ev": 3.7,
+      "side": "Kansas City Chiefs +2.5"
+     }
+    },
+    "prop_lean": {
+     "ev": 0.8,
+     "pick": "Brandin Cooks Over 0.5 Rec",
+     "price": -188,
+     "src": "Consensus (2)"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "Jacksonville Jaguars @ Dallas Cowboys",
+    "away": "Jacksonville Jaguars",
+    "home": "Dallas Cowboys",
+    "start": "2026-12-28T01:20:00Z",
+    "markets": {
+     "Spread": {
+      "fd": 3.5,
+      "ours": 3.2,
+      "gap": 0.3,
+      "grade": "",
+      "ev": -2.6,
+      "side": "Dallas Cowboys +3.5"
+     }
+    },
+    "prop_lean": {
+     "ev": 2.8,
+     "pick": "Javonte Williams Under 2.5 Rec",
+     "price": -122,
      "src": "Pinnacle"
     }
    }
