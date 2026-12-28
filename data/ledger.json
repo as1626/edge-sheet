@@ -8019,9 +8019,9 @@
    "market_signal": "neutral",
    "close_line": null,
    "close_src": null,
-   "status": "pending",
-   "score": null,
-   "result_units": null,
+   "status": "lost",
+   "score": "James Madison Dukes 31, Pittsburgh Panthers 17",
+   "result_units": -0.0,
    "note": "Tracked until this model is validated"
   },
   {
@@ -8052,9 +8052,9 @@
    "market_signal": "neutral",
    "close_line": null,
    "close_src": null,
-   "status": "pending",
-   "score": null,
-   "result_units": null,
+   "status": "won",
+   "score": "Virginia Cavaliers 14, Northwestern Wildcats 20",
+   "result_units": 0.0,
    "note": "Tracked until this model is validated"
   },
   {
@@ -8085,9 +8085,9 @@
    "market_signal": "neutral",
    "close_line": null,
    "close_src": null,
-   "status": "pending",
-   "score": null,
-   "result_units": null,
+   "status": "lost",
+   "score": "Marshall Thundering Herd 41, Central Michigan Chippewas 24",
+   "result_units": -0.0,
    "note": "Tracked until this model is validated"
   },
   {
@@ -8117,9 +8117,9 @@
    "market_signal": "neutral",
    "close_line": null,
    "close_src": null,
-   "status": "pending",
-   "score": null,
-   "result_units": null
+   "status": "won",
+   "score": "Cleveland Browns 20, Baltimore Ravens 23",
+   "result_units": 0.259
   },
   {
    "id": "2026-12-27|New England Patriots @ New York Jets|Spread",
@@ -8149,9 +8149,9 @@
    "market_signal": "neutral",
    "close_line": null,
    "close_src": null,
-   "status": "pending",
-   "score": null,
-   "result_units": null,
+   "status": "lost",
+   "score": "New England Patriots 0, New York Jets 34",
+   "result_units": -0.0,
    "note": "Tracked until this model is validated"
   },
   {
@@ -8203,7 +8203,7 @@
    "note": "Voided 15 plays added by the 8:49 PM card run after their games had started (live odds priced as pregame). Bug fixed: started games are now excluded everywhere."
   }
  ],
- "updated_label": "Sun Dec 27 \u00b7 10:29 AM ET",
+ "updated_label": "Sun Dec 27 \u00b7 7:11 PM ET",
  "slate_date": "2026-12-27",
  "slate_label": "Sun Dec 27",
  "run_note": "Props skipped: 33 Odds API credits left (floor 120).",
