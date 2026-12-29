@@ -8184,9 +8184,9 @@
    "market_signal": "neutral",
    "close_line": null,
    "close_src": null,
-   "status": "pending",
-   "score": null,
-   "result_units": null
+   "status": "won",
+   "score": "Elic Ayomanor: 3 RECEPTIONS",
+   "result_units": 0.184
   }
  ],
  "snapshots": [
@@ -8203,7 +8203,7 @@
    "note": "Voided 15 plays added by the 8:49 PM card run after their games had started (live odds priced as pregame). Bug fixed: started games are now excluded everywhere."
   }
  ],
- "updated_label": "Sun Dec 27 \u00b7 7:11 PM ET",
+ "updated_label": "Mon Dec 28 \u00b7 9:27 PM ET",
  "slate_date": "2026-12-27",
  "slate_label": "Sun Dec 27",
  "run_note": "Props skipped: 33 Odds API credits left (floor 120).",
